@@ -7,7 +7,7 @@
 
 A personal learning project on the engineering side of enterprise telephony: Microsoft Teams Phone with Direct Routing through Session Border Controllers (SBCs). I am a full-stack developer with an AI background, and I built this to learn the domain by automating and monitoring it, treating voice configuration as code.
 
-> **Honesty note.** This is a lab, not production experience. The monitoring data is simulated. The SBC lab uses open-source software, not AudioCodes. The PowerShell has not been run against a real tenant yet. The status table below says exactly what has been verified.
+> **Note.** This is a lab where the monitoring data is currently simulated. The SBC lab uses open-source software, not AudioCodes, but the underlying technology is the same . The PowerShell has not been run against a real tenant _yet_. The status table below says exactly what has been verified.
 
 ## What is in here
 
@@ -78,7 +78,7 @@ pip install pytest && pytest -q tests
 
 ## Publish your own copy
 
-1. Fork or copy this repo and replace `vibeviksing` in this README and in `dashboard/index.html`.
+1. Fork or copy this repo and replace `YOUR-USERNAME` with your github username in this README and in `dashboard/index.html`.
 2. In **Settings > Pages**, set **Source** to **GitHub Actions**.
 3. Push to `main`. The workflow publishes the dashboard and refreshes it every 6 hours.
 4. Optional: add an `ANTHROPIC_API_KEY` repository secret for AI-written summaries. Without it the rule-based summary is used. The key is only used at build time and never reaches the browser.
