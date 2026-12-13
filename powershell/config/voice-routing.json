@@ -1,0 +1,23 @@
+{
+  "_comment": "Desired Teams Direct Routing state. Edit this file, open a pull request, and let the pipeline validate it.",
+  "sbcs": [
+    { "fqdn": "sbc1.example.com", "signalingPort": 5061, "maxConcurrentSessions": 100, "enabled": true },
+    { "fqdn": "sbc2.example.com", "signalingPort": 5061, "maxConcurrentSessions": 100, "enabled": true }
+  ],
+  "pstnUsages": [ "Internal-Calls", "National-Calls" ],
+  "voiceRoutes": [
+    {
+      "name": "NL-National",
+      "priority": 1,
+      "numberPattern": "^\\+31\\d{9}$",
+      "sbcs": [ "sbc1.example.com", "sbc2.example.com" ],
+      "pstnUsage": "National-Calls"
+    }
+  ],
+  "voiceRoutingPolicies": [
+    { "identity": "NL-Standard", "pstnUsages": [ "Internal-Calls", "National-Calls" ] }
+  ],
+  "callQueues": [
+    { "name": "Service-Desk", "routingMethod": "LongestIdle", "agentAlertTime": 20, "timeoutSeconds": 120 }
+  ]
+}

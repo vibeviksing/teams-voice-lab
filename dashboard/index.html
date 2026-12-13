@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice quality monitor (simulated data)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>SBC trunk quality monitor</h1>
+  <p class="banner">Simulated data. No real calls or customers. Built as a learning project for Teams Phone and SBC monitoring.</p>
+  <p class="meta" id="meta">Loading...</p>
+</header>
+
+<main>
+  <section class="card" aria-labelledby="sum-h">
+    <h2 id="sum-h">Status summary <span class="pill" id="mode"></span></h2>
+    <p id="summary">Loading...</p>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+  <section class="card">
+    <h2>Packet loss (%)</h2>
+    <div class="chart" id="chart-loss"></div>
+  </section>
+  <section class="card">
+    <h2>Jitter (ms)</h2>
+    <div class="chart" id="chart-jitter"></div>
+  </section>
+  <section class="card">
+    <h2>Estimated MOS</h2>
+    <div class="chart" id="chart-mos"></div>
+  </section>
+
+  <section class="card">
+    <h2>Incidents</h2>
+    <div id="incidents"></div>
+  </section>
+
+  <p class="legend"><span class="sw s0"></span> sbc-primary <span class="sw s1"></span> sbc-secondary <span class="sw th"></span> threshold</p>
+</main>
+
+<footer>
+  <a href="https://github.com/YOUR-USERNAME/teams-voice-lab">Source on GitHub</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

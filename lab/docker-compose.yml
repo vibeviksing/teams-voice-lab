@@ -1,0 +1,24 @@
+# Local SIP lab: a small open-source PBX that stands in for an SBC so you can
+# practise reading SIP signalling. Runs on your own machine only.
+#
+# STATUS: scaffold, not yet tested end to end. Image and tag may need adjusting.
+# SECURITY: binds to localhost only. Do not publish these ports to the internet.
+#
+# Use:  docker compose up -d
+# Then register two softphones (e.g. Linphone) to 127.0.0.1:5060 with the users in
+# asterisk/pjsip.conf, and dial 6000 (echo test) or the other user's extension.
+services:
+  asterisk:
+    image: andrius/asterisk:latest
+    container_name: voice-lab-asterisk
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5060:5060/udp"
+      - "127.0.0.1:5060:5060/tcp"
+      - "127.0.0.1:10000-10100:10000-10100/udp"
+    volumes:
+      - ./asterisk/pjsip.conf:/etc/asterisk/pjsip.conf:ro
+      - ./asterisk/extensions.conf:/etc/asterisk/extensions.conf:ro
+      - ./asterisk/rtp.conf:/etc/asterisk/rtp.conf:ro
+    security_opt:
+      - no-new-privileges:true

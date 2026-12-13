@@ -1,0 +1,24 @@
+{
+ "generated_at": "2026-12-13T18:43:58Z",
+ "mode": "rules",
+ "simulated": true,
+ "incident_count": 1,
+ "incidents": [
+  {
+   "trunk": "sbc-secondary",
+   "start": "2026-12-13T10:45:00Z",
+   "end": "2026-12-13T12:15:00Z",
+   "reasons": [
+    "failed calls",
+    "jitter",
+    "low MOS",
+    "packet loss"
+   ],
+   "peak_loss": 3.72,
+   "peak_jitter": 53.7,
+   "worst_mos": 2.45,
+   "failed_calls": 35
+  }
+ ],
+ "summary": "1 incident(s) detected in the last 24 hours. sbc-secondary: failed calls, jitter, low MOS, packet loss from 2026-12-13T10:45:00Z to 2026-12-13T12:15:00Z (peak loss 3.72%, peak jitter 53.7 ms, worst MOS 2.45, 35 failed calls). Likely cause: network congestion or an unstable path between the SBC and the carrier or Microsoft edge. Suggested first step: compare both trunks and check the SBC and carrier-side logs for the window above."
+}

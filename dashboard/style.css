@@ -1,0 +1,31 @@
+:root {
+  --bg: #f7f7f5; --card: #ffffff; --text: #1c1c1a; --muted: #6b6b66; --border: #e2e2dc;
+  --s0: #185FA5; --s1: #BA7517; --th: #A32D2D; --bad-bg: #FCEBEB; --ok-bg: #EAF3DE;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151513; --card: #1f1f1c; --text: #ececE8; --muted: #a0a09a; --border: #34342f;
+    --s0: #85B7EB; --s1: #EF9F27; --th: #F09595; --bad-bg: #501313; --ok-bg: #173404; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+header, main, footer { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 24px; }
+h1 { font-size: 22px; font-weight: 500; margin: 0 0 8px; }
+h2 { font-size: 16px; font-weight: 500; margin: 0 0 8px; }
+.banner { background: var(--bad-bg); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; margin: 0 0 8px; font-size: 14px; }
+.meta { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.pill { font-size: 11px; font-weight: 400; border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px; color: var(--muted); vertical-align: middle; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+.kpi .v { font-size: 22px; font-weight: 500; }
+.kpi .l { font-size: 12px; color: var(--muted); }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart text { fill: var(--muted); font-size: 11px; }
+.incident { border-left: 3px solid var(--th); padding: 4px 10px; margin: 8px 0; font-size: 14px; }
+.ok { background: var(--ok-bg); border-radius: 8px; padding: 8px 12px; font-size: 14px; }
+.legend { font-size: 13px; color: var(--muted); }
+.sw { display: inline-block; width: 12px; height: 3px; margin: 0 4px 3px 12px; }
+.s0 { background: var(--s0); } .s1 { background: var(--s1); } .th { background: var(--th); }
+footer { padding: 8px 16px 32px; font-size: 13px; }
+a { color: var(--s0); }
