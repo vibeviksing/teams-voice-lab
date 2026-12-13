@@ -7,7 +7,7 @@
 
 A personal learning project on the engineering side of enterprise telephony: Microsoft Teams Phone with Direct Routing through Session Border Controllers (SBCs). I am a full-stack developer with an AI background, and I built this to learn the domain by automating and monitoring it, treating voice configuration as code.
 
-> **Note.** This is a lab where the monitoring data is currently simulated. The SBC lab uses open-source software, not AudioCodes, but the underlying technology is the same . The PowerShell has not been run against a real tenant _yet_. The status table below says exactly what has been verified.
+> **Note.** This is a lab where the monitoring data is currently simulated. The SBC lab uses Asterisk, an open-source PBX, to study the SIP and RTP fundamentals that SBCs build on. The PowerShell has not been run against a real tenant _yet_. The status table below says exactly what has been verified.
 
 ## What is in here
 
