@@ -1,9 +1,9 @@
 # Teams voice lab
 
-[![CI](https://github.com/YOUR-USERNAME/teams-voice-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/teams-voice-lab/actions/workflows/ci.yml)
-[![Dashboard](https://github.com/YOUR-USERNAME/teams-voice-lab/actions/workflows/pages.yml/badge.svg)](https://YOUR-USERNAME.github.io/teams-voice-lab/)
+[![CI](https://github.com/vibeviksing/teams-voice-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vibeviksing/teams-voice-lab/actions/workflows/ci.yml)
+[![Dashboard](https://github.com/vibeviksing/teams-voice-lab/actions/workflows/pages.yml/badge.svg)](https://vibeviksing.github.io/teams-voice-lab/)
 
-**Live dashboard (simulated data): https://YOUR-USERNAME.github.io/teams-voice-lab/**
+**Live dashboard (simulated data): https://vibeviksing.github.io/teams-voice-lab/**
 
 A personal learning project on the engineering side of enterprise telephony: Microsoft Teams Phone with Direct Routing through Session Border Controllers (SBCs). I am a full-stack developer with an AI background, and I built this to learn the domain by automating and monitoring it, treating voice configuration as code.
 
@@ -78,7 +78,7 @@ pip install pytest && pytest -q tests
 
 ## Publish your own copy
 
-1. Fork or copy this repo and replace `YOUR-USERNAME` in this README and in `dashboard/index.html`.
+1. Fork or copy this repo and replace `vibeviksing` in this README and in `dashboard/index.html`.
 2. In **Settings > Pages**, set **Source** to **GitHub Actions**.
 3. Push to `main`. The workflow publishes the dashboard and refreshes it every 6 hours.
 4. Optional: add an `ANTHROPIC_API_KEY` repository secret for AI-written summaries. Without it the rule-based summary is used. The key is only used at build time and never reaches the browser.
