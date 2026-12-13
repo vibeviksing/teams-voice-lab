@@ -1,6 +1,6 @@
 # SIP lab (local)
 
-A small PBX that plays the "border checkpoint" role so you can watch real SIP signalling. It is a stand-in for an SBC: same ideas (registration, routing, media), different product from the AudioCodes SBCs used in production.
+A small PBX that plays the "border checkpoint" role so you can watch real SIP signalling. It is a simple stand-in for studying the SIP signalling an SBC handles.
 
 **Status: scaffold. Not yet tested end to end.** Update this line once you have made a test call.
 
